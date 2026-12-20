@@ -1,6 +1,7 @@
 {
   "name": "doss",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Duplicated version of Toss application",
   "scripts": {
     "build": "turbo build",
